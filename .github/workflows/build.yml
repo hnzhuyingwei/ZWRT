@@ -46,6 +46,9 @@ jobs:
           CONFIG_TARGET_zte=y
           CONFIG_TARGET_zte_zx279133=y
           CONFIG_TARGET_zte_zx279133_DEVICE_${{ github.event.inputs.device }}=y
+          CONFIG_PACKAGE_luci-app-ddns-go=y
+          CONFIG_PACKAGE_luci-i18n-ddns-go-zh-cn=y
+          CONFIG_PACKAGE_ddns-go=y
           EOF
           make defconfig
 
